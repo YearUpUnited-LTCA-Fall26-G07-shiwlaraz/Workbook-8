@@ -326,7 +326,7 @@
             "meta": {
                 "id": "fld_5d4df0e378da458b8b71fe87ffda1bb4",
                 "created": 1797442644193,
-                "modified": 1797442644193,
+                "modified": 1797448618189,
                 "sortKey": -1797442644193,
                 "description": ""
             },
@@ -336,7 +336,7 @@
                     "meta": {
                         "id": "fld_09371a88b3de4cb484c70e267c7f7fce",
                         "created": 1797442665999,
-                        "modified": 1797442672433,
+                        "modified": 1797450429589,
                         "sortKey": -1797442665999,
                         "description": ""
                     },
@@ -393,7 +393,7 @@
                             "meta": {
                                 "id": "req_8ec208bc31294a39b366ae5812e4caa8",
                                 "created": 1797364905588,
-                                "modified": 1797444336099,
+                                "modified": 1797448555248,
                                 "isPrivate": false,
                                 "description": "",
                                 "sortKey": -1797442891872
@@ -483,7 +483,7 @@
                     "meta": {
                         "id": "fld_822fb2b5ca8e4d2185f1155238664301",
                         "created": 1797442765399,
-                        "modified": 1797444386125,
+                        "modified": 1797448582612,
                         "sortKey": -1797442765399,
                         "description": ""
                     },
@@ -680,164 +680,310 @@
                             }
                         }
                     ]
+                }
+            ]
+        },
+        {
+            "name": "02 - Changing an endpoint",
+            "meta": {
+                "id": "fld_a21160bf91d848efb69daf1b37acb6df",
+                "created": 1797448669664,
+                "modified": 1797448669664,
+                "sortKey": -1797448669664,
+                "description": ""
+            },
+            "children": [
+                {
+                    "url": "http://localhost:8081/api/candidates",
+                    "name": "01 - Get All Candidates",
+                    "meta": {
+                        "id": "req_aa17904a9e984c299ee1bbcbac17140e",
+                        "created": 1797443964563,
+                        "modified": 1797448834069,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797448817178.75
+                    },
+                    "method": "GET",
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
+                        },
+                        "rebuildPath": true
+                    }
                 },
                 {
-                    "name": "02 - Changing an Endpoint",
+                    "url": "http://localhost:8081/api/candidates?fieldOfStudy=Computer Science",
+                    "name": "02 - Filter by Computer Science",
                     "meta": {
-                        "id": "fld_cf2bbee3552948ae9d85a9cdeee26ba1",
-                        "created": 1797442787715,
-                        "modified": 1797443931101,
-                        "sortKey": -1797442787715,
-                        "description": ""
+                        "id": "req_248afd84221744348706880f4ba49709",
+                        "created": 1797443997856,
+                        "modified": 1797448832247,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797448817172.5
                     },
-                    "children": [
-                        {
-                            "url": "http://localhost:8081/api/candidates",
-                            "name": "01 - Get All Candidates",
-                            "meta": {
-                                "id": "req_aa17904a9e984c299ee1bbcbac17140e",
-                                "created": 1797443964563,
-                                "modified": 1797443980886,
-                                "isPrivate": false,
-                                "description": "",
-                                "sortKey": -1797443964563
-                            },
-                            "method": "GET",
-                            "settings": {
-                                "renderRequestBody": true,
-                                "encodeUrl": true,
-                                "followRedirects": "global",
-                                "cookies": {
-                                    "send": true,
-                                    "store": true
-                                },
-                                "rebuildPath": true
-                            }
+                    "method": "GET",
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
                         },
-                        {
-                            "url": "http://localhost:8081/api/candidates?fieldOfStudy=Computer Science",
-                            "name": "02 - Filter by Computer Science",
-                            "meta": {
-                                "id": "req_248afd84221744348706880f4ba49709",
-                                "created": 1797443997856,
-                                "modified": 1797444017361,
-                                "isPrivate": false,
-                                "description": "",
-                                "sortKey": -1797443997856
-                            },
-                            "method": "GET",
-                            "settings": {
-                                "renderRequestBody": true,
-                                "encodeUrl": true,
-                                "followRedirects": "global",
-                                "cookies": {
-                                    "send": true,
-                                    "store": true
-                                },
-                                "rebuildPath": true
-                            }
+                        "rebuildPath": true
+                    }
+                },
+                {
+                    "url": "http://localhost:8081/api/candidates?fieldOfStudy=Data Science",
+                    "name": "03 - Filter by Data Science",
+                    "meta": {
+                        "id": "req_c6f8d88f41a942c6b6fb3094b10b690b",
+                        "created": 1797444031599,
+                        "modified": 1797448829825,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797448817185
+                    },
+                    "method": "GET",
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
                         },
-                        {
-                            "url": "http://localhost:8081/api/candidates?fieldOfStudy=Data Science",
-                            "name": "03 - Filter by Data Science",
-                            "meta": {
-                                "id": "req_c6f8d88f41a942c6b6fb3094b10b690b",
-                                "created": 1797444031599,
-                                "modified": 1797444051882,
-                                "isPrivate": false,
-                                "description": "",
-                                "sortKey": -1797444031599
-                            },
-                            "method": "GET",
-                            "settings": {
-                                "renderRequestBody": true,
-                                "encodeUrl": true,
-                                "followRedirects": "global",
-                                "cookies": {
-                                    "send": true,
-                                    "store": true
-                                },
-                                "rebuildPath": true
-                            }
+                        "rebuildPath": true
+                    }
+                },
+                {
+                    "url": "http://localhost:8081/api/candidates?fieldOfStudy=computer science",
+                    "name": "04 - Case Insensitive Filter",
+                    "meta": {
+                        "id": "req_1cabdcffa50c42b68a5e56266a4d01d4",
+                        "created": 1797444068497,
+                        "modified": 1797448828365,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797448817210
+                    },
+                    "method": "GET",
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
                         },
-                        {
-                            "url": "http://localhost:8081/api/candidates?fieldOfStudy=computer science",
-                            "name": "04 - Case Insensitive Filter",
-                            "meta": {
-                                "id": "req_1cabdcffa50c42b68a5e56266a4d01d4",
-                                "created": 1797444068497,
-                                "modified": 1797444086560,
-                                "isPrivate": false,
-                                "description": "",
-                                "sortKey": -1797444068497
-                            },
-                            "method": "GET",
-                            "settings": {
-                                "renderRequestBody": true,
-                                "encodeUrl": true,
-                                "followRedirects": "global",
-                                "cookies": {
-                                    "send": true,
-                                    "store": true
-                                },
-                                "rebuildPath": true
-                            }
+                        "rebuildPath": true
+                    }
+                },
+                {
+                    "url": "http://localhost:8081/api/candidates?fieldOfStudy=xyzabc",
+                    "name": "05 - Filter by Nonexistent Field",
+                    "meta": {
+                        "id": "req_d20ce9d3806b4600b710a52b6d6a1c58",
+                        "created": 1797444096051,
+                        "modified": 1797448823473,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797448817260
+                    },
+                    "method": "GET",
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
                         },
+                        "rebuildPath": true
+                    }
+                },
+                {
+                    "url": "http://localhost:8081/api/candidates",
+                    "name": "06 - Search Using Param",
+                    "meta": {
+                        "id": "req_7555709834eb44238f07d0b1124ae1c3",
+                        "created": 1797444144356,
+                        "modified": 1797448822012,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797448817060
+                    },
+                    "method": "GET",
+                    "parameters": [
                         {
-                            "url": "http://localhost:8081/api/candidates?fieldOfStudy=xyzabc",
-                            "name": "05 - Filter by Nonexistent Field",
-                            "meta": {
-                                "id": "req_d20ce9d3806b4600b710a52b6d6a1c58",
-                                "created": 1797444096051,
-                                "modified": 1797444105696,
-                                "isPrivate": false,
-                                "description": "",
-                                "sortKey": -1797444096051
-                            },
-                            "method": "GET",
-                            "settings": {
-                                "renderRequestBody": true,
-                                "encodeUrl": true,
-                                "followRedirects": "global",
-                                "cookies": {
-                                    "send": true,
-                                    "store": true
-                                },
-                                "rebuildPath": true
-                            }
-                        },
-                        {
-                            "url": "http://localhost:8081/api/candidates",
-                            "name": "06 - Search Using Param",
-                            "meta": {
-                                "id": "req_7555709834eb44238f07d0b1124ae1c3",
-                                "created": 1797444144356,
-                                "modified": 1797444183932,
-                                "isPrivate": false,
-                                "description": "",
-                                "sortKey": -1797444144356
-                            },
-                            "method": "GET",
-                            "parameters": [
-                                {
-                                    "name": "fieldOfStudy",
-                                    "value": "Computer Science",
-                                    "description": "",
-                                    "disabled": false
-                                }
-                            ],
-                            "settings": {
-                                "renderRequestBody": true,
-                                "encodeUrl": true,
-                                "followRedirects": "global",
-                                "cookies": {
-                                    "send": true,
-                                    "store": true
-                                },
-                                "rebuildPath": true
-                            }
+                            "name": "fieldOfStudy",
+                            "value": "Computer Science",
+                            "description": "",
+                            "disabled": false
                         }
-                    ]
+                    ],
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
+                        },
+                        "rebuildPath": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "04 - Adding to the Data Model",
+            "meta": {
+                "id": "fld_f882e9b9bb2f4272a69cd2de5c3b8c3d",
+                "created": 1797448868432,
+                "modified": 1797448868432,
+                "sortKey": -1797448868432,
+                "description": ""
+            },
+            "children": [
+                {
+                    "url": "http://localhost:8081/api/candidates",
+                    "name": "01 - Candidate With TimeStamp",
+                    "meta": {
+                        "id": "req_616ef531acc14527bc5502c67a90a92e",
+                        "created": 1797448908442,
+                        "modified": 1797449175835,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797448908442
+                    },
+                    "method": "POST",
+                    "body": {
+                        "mimeType": "application/json",
+                        "text": "\t\t\n\t\t{\"name\": \"Neon \",\n\t\t\"email\": \"Neonstar@yahoo.com\",\n\t\t\"fieldOfStudy\": \"Data Analytics\"\n\t\t}\n\t\t"
+                    },
+                    "headers": [
+                        {
+                            "name": "Content-Type",
+                            "value": "application/json"
+                        }
+                    ],
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
+                        },
+                        "rebuildPath": true
+                    }
+                },
+                {
+                    "url": "http://localhost:8081/api/candidates",
+                    "name": "02 - Get All Candidates With 1 TimeStamp",
+                    "meta": {
+                        "id": "req_34119c9724d64768828b551753df5623",
+                        "created": 1797449199372,
+                        "modified": 1797449256397,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797449199372
+                    },
+                    "method": "GET",
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
+                        },
+                        "rebuildPath": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "05 - Working with Config Values",
+            "meta": {
+                "id": "fld_250d81afd3924e65ac9e5bcd1372687d",
+                "created": 1797450061261,
+                "modified": 1797450061261,
+                "sortKey": -1797450061261,
+                "description": ""
+            },
+            "children": [
+                {
+                    "url": "http://localhost:8081/api/candidates",
+                    "name": "01 - Create Candidate visibility (False)",
+                    "meta": {
+                        "id": "req_7f9f375a08e84250a190e271773571be",
+                        "created": 1797450167883,
+                        "modified": 1797450461993,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797450167883
+                    },
+                    "method": "POST",
+                    "body": {
+                        "mimeType": "application/json",
+                        "text": "{\n\t\"name\": \"Denzel\",\n\t\"email\": \"denzel@gmail.com\",\n\t\"fieldOfStudy\": \"Application Development\"\n}"
+                    },
+                    "headers": [
+                        {
+                            "name": "Content-Type",
+                            "value": "application/json"
+                        }
+                    ],
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
+                        },
+                        "rebuildPath": true
+                    }
+                },
+                {
+                    "url": "http://localhost:8081/api/candidates",
+                    "name": "02 - Create candidate visibility (True)",
+                    "meta": {
+                        "id": "req_52a3bf841e5f48299490e327b0701656",
+                        "created": 1797450467303,
+                        "modified": 1797450661742,
+                        "isPrivate": false,
+                        "description": "",
+                        "sortKey": -1797450467303
+                    },
+                    "method": "POST",
+                    "body": {
+                        "mimeType": "application/json",
+                        "text": "{\n\t\"name\": \"Walen\",\n\t\"email\": \"walen@my.yearupunited.org\",\n\t\"fieldOfStudy\": \"Application Development\"\n}"
+                    },
+                    "headers": [
+                        {
+                            "name": "Content-Type",
+                            "value": "application/json"
+                        }
+                    ],
+                    "settings": {
+                        "renderRequestBody": true,
+                        "encodeUrl": true,
+                        "followRedirects": "global",
+                        "cookies": {
+                            "send": true,
+                            "store": true
+                        },
+                        "rebuildPath": true
+                    }
                 }
             ]
         }
