@@ -1,0 +1,70 @@
+<mxfile host="Electron">
+  <diagram name="Spring Boot Architecture" id="0">
+    <mxGraphModel dx="2906" dy="1267" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;spacing=10;fillColor=#e1d5e7;strokeColor=#64748b;" value="&lt;b&gt;CLIENT / FRONTEND&lt;/b&gt;&lt;br&gt;Browser • HTML / JavaScript • Insomnia • Swagger UI&lt;br&gt;HTTP GET / POST / PUT / DELETE" vertex="1">
+          <mxGeometry height="100" width="620" x="420" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="controller" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;spacing=10;fillColor=#dae8fc;strokeColor=#64748b;" value="&lt;b&gt;CONTROLLER LAYER&lt;/b&gt;&lt;br&gt;InternshipController | CandidateController&lt;br&gt;@RestController • Maps URL and HTTP method&lt;br&gt;Receives JSON / ID; returns ResponseEntity" vertex="1">
+          <mxGeometry height="125" width="620" x="420" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;spacing=10;fillColor=#d5e8d4;strokeColor=#64748b;" value="&lt;b&gt;SERVICE LAYER&lt;/b&gt;&lt;br&gt;InternshipService | CandidateService&lt;br&gt;@Service • Business logic and validation&lt;br&gt;Filters published internships; calls repository" vertex="1">
+          <mxGeometry height="125" width="620" x="420" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;spacing=10;fillColor=#fff2cc;strokeColor=#64748b;" value="&lt;b&gt;REPOSITORY LAYER&lt;/b&gt;&lt;br&gt;InternshipRepository | CandidateRepository&lt;br&gt;Spring Data JPA • findAll(), findById(), save(), deleteById()" vertex="1">
+          <mxGeometry height="110" width="620" x="420" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="jpa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;spacing=10;fillColor=#ffe6cc;strokeColor=#64748b;" value="&lt;b&gt;JPA / HIBERNATE / JDBC&lt;/b&gt;&lt;br&gt;Maps entities to SQL and SQL rows back to Java objects" vertex="1">
+          <mxGeometry height="80" width="620" x="420" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;spacing=10;fillColor=#f8cecc;strokeColor=#64748b;shape=cylinder3;boundedLbl=1;" value="&lt;b&gt;MySQL DATABASE — internships&lt;/b&gt;&lt;br&gt;Tables: internships | candidates" vertex="1">
+          <mxGeometry height="90" width="620" x="420" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="model" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;spacing=10;fillColor=#e1d5e7;strokeColor=#64748b;" value="&lt;b&gt;MODEL / ENTITY LAYER&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Internship&lt;/b&gt;&lt;br&gt;id, title, company, description,&lt;br&gt;location, published&lt;br&gt;&lt;br&gt;&lt;b&gt;Candidate&lt;/b&gt;&lt;br&gt;id, name, email, fieldOfStudy&lt;br&gt;&lt;br&gt;@Entity • @Id • @GeneratedValue&lt;br&gt;&lt;br&gt;Shared Java objects used by all three layers.&lt;br&gt;Models do not call the layers." vertex="1">
+          <mxGeometry height="420" width="350" x="1110" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="down0" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2563eb;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" target="controller" value="HTTP request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="up0" edge="1" parent="1" source="controller" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#15803d;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;entryX=0.75;entryY=1;" target="client" value="HTTP status + JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="down1" edge="1" parent="1" source="controller" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2563eb;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" target="service" value="Java method call">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="up1" edge="1" parent="1" source="service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#15803d;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;entryX=0.75;entryY=1;" target="controller" value="Entity / List / result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="down2" edge="1" parent="1" source="service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2563eb;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" target="repo" value="CRUD method">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="up2" edge="1" parent="1" source="repo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#15803d;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;entryX=0.75;entryY=1;" target="service" value="Entity / List / result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="down3" edge="1" parent="1" source="repo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2563eb;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" target="jpa" value="JPA operation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="up3" edge="1" parent="1" source="jpa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#15803d;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;entryX=0.75;entryY=1;" target="repo" value="Mapped entities">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="down4" edge="1" parent="1" source="jpa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2563eb;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" target="db" value="SQL query / update">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="up4" edge="1" parent="1" source="db" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#15803d;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;entryX=0.75;entryY=1;" target="jpa" value="Rows / result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="model0" edge="1" parent="1" source="controller" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#9333ea;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;exitX=1;exitY=0.5;entryX=0;entryY=0.2;" target="model" value="Uses entity">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="model1" edge="1" parent="1" source="service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#9333ea;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="model" value="Uses entity">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="model2" edge="1" parent="1" source="repo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#9333ea;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;exitX=1;exitY=0.5;entryX=0;entryY=0.8;" target="model" value="Uses entity">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

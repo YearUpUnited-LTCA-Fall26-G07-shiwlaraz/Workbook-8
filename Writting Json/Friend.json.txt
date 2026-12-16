@@ -1,0 +1,11 @@
+{
+  "firstName": "David",
+  "age": 29,
+  "city": "Philadelphia",
+  "likesCoffee": true,
+  "favoriteMovies": [
+    "Interstellar",
+    "Inception",
+    "The Matrix"
+  ]
+}

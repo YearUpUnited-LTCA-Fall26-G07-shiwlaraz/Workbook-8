@@ -1,0 +1,44 @@
+[
+  {
+    "firstName": "David",
+    "age": 29,
+    "city": "Philadelphia",
+    "favoriteMovies": [
+      "Interstellar",
+      "Inception"
+    ],
+    "pet": {
+      "name": "Max",
+      "animal": "dog",
+      "age": 3
+    }
+  },
+  {
+    "firstName": "John",
+    "age": 27,
+    "city": "New York",
+    "favoriteMovies": [
+      "Titanic",
+      "Avatar"
+    ],
+    "pet": {
+      "name": "Luna",
+      "animal": "cat",
+      "age": 2
+    }
+  },
+  {
+    "firstName": "Michael",
+    "age": 30,
+    "city": "Boston",
+    "favoriteMovies": [
+      "Gladiator",
+      "The Matrix"
+    ],
+    "pet": {
+      "name": "Rocky",
+      "animal": "dog",
+      "age": 4
+    }
+  }
+]
