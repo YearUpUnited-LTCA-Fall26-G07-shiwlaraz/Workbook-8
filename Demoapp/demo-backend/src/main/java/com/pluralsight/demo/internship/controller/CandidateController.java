@@ -20,7 +20,7 @@ public class CandidateController {
     }
 
 
-
+    // New Mapping Added (getAllCandidates)
     @GetMapping
     public ResponseEntity<List<Candidate>> getAllCandidates(
             @RequestParam(required = false) String fieldOfStudy) {
@@ -32,6 +32,23 @@ public class CandidateController {
         else {
             candidates = candidateService.getAllCandidates();
         }
+        return ResponseEntity.ok(candidates);
+    }
+    //new Mapping added (searchByName)
+    @GetMapping("/search/name/{name}")
+    public ResponseEntity<List<Candidate>> searchByName(
+            @PathVariable String name) {
+        List<Candidate> candidates;
+        candidates = candidateService.searchByName(name);
+
+        return ResponseEntity.ok(candidates);
+    }
+    //New Mapping added (searchByEmail)
+    @GetMapping("/search/email/{email}")
+    public ResponseEntity<List<Candidate>> searchByEmail(
+            @PathVariable String email) {
+        List<Candidate> candidates;
+        candidates = candidateService.searchByEmail(email);
         return ResponseEntity.ok(candidates);
     }
 

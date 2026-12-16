@@ -1,0 +1,684 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Internship Manager
+meta:
+  id: wrk_5c194ca1df2a41c38b6533fd4522e2e8
+  created: 1797360614906
+  modified: 1797442631374
+  description: ""
+collection:
+  - name: 03 - Adding Functionality
+    meta:
+      id: fld_0aad32752e5046f6b55380aa383741bd
+      created: 1797441128104
+      modified: 1797442821351
+      sortKey: -1797441128104
+      description: ""
+    children:
+      - name: Search by Name
+        meta:
+          id: fld_7d40c6b478b94738b4a3124bee7224e0
+          created: 1797441320355
+          modified: 1797441332086
+          sortKey: -1797441320355
+          description: ""
+        children:
+          - url: http://localhost:8081/api/candidates
+            name: 01 - Get All Candidates
+            meta:
+              id: req_d1d2d1c3f8994d648621f94a34988a01
+              created: 1797441338721
+              modified: 1797441415304
+              isPrivate: false
+              description: ""
+              sortKey: -1797441338721
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/name/Jan de Vries
+            name: 02 - Search by Full Name
+            meta:
+              id: req_dd96e592306949eda62ca1c68acd976f
+              created: 1797441423128
+              modified: 1797441465466
+              isPrivate: false
+              description: ""
+              sortKey: -1797441423128
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/name/Jan
+            name: 03 - Search by Partial Name
+            meta:
+              id: req_e61874a84fec4474820622b2f3c38df4
+              created: 1797441475588
+              modified: 1797441507058
+              isPrivate: false
+              description: ""
+              sortKey: -1797441475588
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/name/jan
+            name: 04 - Search by Lowercase Name
+            meta:
+              id: req_e549c450001542e0846e28cc0f18363d
+              created: 1797441520481
+              modified: 1797441544812
+              isPrivate: false
+              description: ""
+              sortKey: -1797441520481
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/name/JAN
+            name: 05 - Search by Uppercase Name
+            meta:
+              id: req_0f145d8e05b44cbeb4f1e08a68c5b6e3
+              created: 1797441550944
+              modified: 1797441575572
+              isPrivate: false
+              description: ""
+              sortKey: -1797441550944
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/name/xyzabc
+            name: 06 - Search by Nonexistent Name
+            meta:
+              id: req_546747df32e448b199741ced67e2124c
+              created: 1797441588392
+              modified: 1797441613863
+              isPrivate: false
+              description: ""
+              sortKey: -1797441588392
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Search by Email
+        meta:
+          id: fld_ad4ee2be4f93420288ccb340d5b89558
+          created: 1797441668884
+          modified: 1797441668884
+          sortKey: -1797441668884
+          description: ""
+        children:
+          - url: http://localhost:8081/api/candidates/search/email/jan@example.com
+            name: 01 - Search by Full Email
+            meta:
+              id: req_8bc43d1676384c6bbe3cdffd42d8f4c3
+              created: 1797441673502
+              modified: 1797441749269
+              isPrivate: false
+              description: ""
+              sortKey: -1797441673502
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/email/jan
+            name: 02 - Search by Partial Email
+            meta:
+              id: req_ce643a89fc494281af1c9b010023dbd4
+              created: 1797441697393
+              modified: 1797441750906
+              isPrivate: false
+              description: ""
+              sortKey: -1797441697393
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/email/JAN
+            name: 03 - Search by Uppercase Email
+            meta:
+              id: req_46acc2eb4a9444308afe3014d8b804e0
+              created: 1797441726647
+              modified: 1797441808628
+              isPrivate: false
+              description: ""
+              sortKey: -1797441726647
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/email/example
+            name: 04 - Search by Email Domain
+            meta:
+              id: req_ad14da35f0cb44a2b952db6c3965d455
+              created: 1797441814293
+              modified: 1797441836113
+              isPrivate: false
+              description: ""
+              sortKey: -1797441814293
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/email/com
+            name: 05 - Search by Email Extension
+            meta:
+              id: req_38ec369cf5294f288e1e6420c09512f1
+              created: 1797441847174
+              modified: 1797441863122
+              isPrivate: false
+              description: ""
+              sortKey: -1797441847174
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/search/email/xyzabc
+            name: Search by Nonexistent Email
+            meta:
+              id: req_6197800008b94d2b8e25c669828a303a
+              created: 1797441872961
+              modified: 1797441883283
+              isPrivate: false
+              description: ""
+              sortKey: -1797441872961
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+  - name: 01 - CRUD Operations
+    meta:
+      id: fld_5d4df0e378da458b8b71fe87ffda1bb4
+      created: 1797442644193
+      modified: 1797442644193
+      sortKey: -1797442644193
+      description: ""
+    children:
+      - name: Candidates
+        meta:
+          id: fld_09371a88b3de4cb484c70e267c7f7fce
+          created: 1797442665999
+          modified: 1797442672433
+          sortKey: -1797442665999
+          description: ""
+        children:
+          - url: http://localhost:8081/api/candidates
+            name: 08 - Get All Candidates.
+            meta:
+              id: req_dcf2b619542a4ebb80c39422bb139d97
+              created: 1797364619298
+              modified: 1797444279684
+              isPrivate: false
+              description: ""
+              sortKey: -1797442891909.5
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/3
+            name: 09 - Get Candidate By ID
+            meta:
+              id: req_6a95b2ed25e34da2bb8ed4f3a6e576ca
+              created: 1797364755953
+              modified: 1797444301813
+              isPrivate: false
+              description: ""
+              sortKey: -1797442891897
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates
+            name: 10 - Create Candidate
+            meta:
+              id: req_8ec208bc31294a39b366ae5812e4caa8
+              created: 1797364905588
+              modified: 1797444336099
+              isPrivate: false
+              description: ""
+              sortKey: -1797442891872
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "name": "Megan Clark",
+                  "email": "megan.clark@email.com",
+                  "fieldOfStudy": "Computer Science"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "\thttp://localhost:8080/api/candidates/6"
+            name: 11 - Update Candidate
+            meta:
+              id: req_5c6cdeac07884b8095d1a4d5f6591611
+              created: 1797365034760
+              modified: 1797442906919
+              isPrivate: false
+              description: ""
+              sortKey: -1797442891922
+            method: GET
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "name": "Megan Clark",
+                  "email": "megan.clark@email.com",
+                  "fieldOfStudy": "Software Engineering"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates/7
+            name: 12 - Delete Candidate
+            meta:
+              id: req_e74c890b72c945f0af67122cc0591c87
+              created: 1797365122291
+              modified: 1797444370644
+              isPrivate: false
+              description: ""
+              sortKey: -1797442891822
+            method: DELETE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Internships
+        meta:
+          id: fld_822fb2b5ca8e4d2185f1155238664301
+          created: 1797442765399
+          modified: 1797444386125
+          sortKey: -1797442765399
+          description: ""
+        children:
+          - url: http://localhost:8080/api/internships
+            name: Get All Internships
+            meta:
+              id: req_e6c48153497c418f866dfde08008d7e7
+              created: 1797360615138
+              modified: 1797442923189
+              isPrivate: false
+              description: ""
+              sortKey: -1797442855141
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/api/internships
+            name: Create internship
+            meta:
+              id: req_e26c5449561a411593f1b2200e35e815
+              created: 1797361853579
+              modified: 1797442927905
+              isPrivate: false
+              description: ""
+              sortKey: -1797442855241
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                    "title": "Software Developer Intern",
+                    "company": "Bank of America",
+                    "description": "Develop Java and Spring Boot applications",
+                    "location": "New York",
+                    "published": true
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/internships
+            name: 13 - Get All Internships (Bonus)
+            meta:
+              id: req_e9b1e55ad06b4cdbab62662e1eea2bee
+              created: 1797365517427
+              modified: 1797444389316
+              isPrivate: false
+              description: ""
+              sortKey: -1797442855003.5
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/internships/1
+            name: 14 - Get Internship By ID
+            meta:
+              id: req_2e962c14914e4f8fb6c46bc5604e7032
+              created: 1797365717112
+              modified: 1797444419738
+              isPrivate: false
+              description: ""
+              sortKey: -1797442855016
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/internships
+            name: 15 - Create Internship
+            meta:
+              id: req_332870ff37c240c09e72d604c372d726
+              created: 1797365748352
+              modified: 1797444455160
+              isPrivate: false
+              description: ""
+              sortKey: -1797442854991
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "title": "Cloud Engineer Intern",
+                  "company": "Amazon",
+                  "description": "Work with AWS, Linux and Kubernetes",
+                  "location": "Philadelphia",
+                  "published": true
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/internships/2
+            name: 16 - Update Internship
+            meta:
+              id: req_9070ab6dd005494ab858ee5bd9a5172a
+              created: 1797365820213
+              modified: 1797444717425
+              isPrivate: false
+              description: ""
+              sortKey: -1797442855041
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "title": "Cloud Engineer Intern",
+                  "company": "Amazon",
+                  "description": "Work with AWS, Linux and Kubernetes",
+                  "location": "Philadelphia",
+                  "published": true
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/internships/2
+            name: 17 - Delete Internship
+            meta:
+              id: req_e7d140f2b1df439096c4fdff63e03e6b
+              created: 1797365870590
+              modified: 1797444759970
+              isPrivate: false
+              description: ""
+              sortKey: -1797442854941
+            method: DELETE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: 02 - Changing an Endpoint
+        meta:
+          id: fld_cf2bbee3552948ae9d85a9cdeee26ba1
+          created: 1797442787715
+          modified: 1797443931101
+          sortKey: -1797442787715
+          description: ""
+        children:
+          - url: http://localhost:8081/api/candidates
+            name: 01 - Get All Candidates
+            meta:
+              id: req_aa17904a9e984c299ee1bbcbac17140e
+              created: 1797443964563
+              modified: 1797443980886
+              isPrivate: false
+              description: ""
+              sortKey: -1797443964563
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates?fieldOfStudy=Computer Science
+            name: 02 - Filter by Computer Science
+            meta:
+              id: req_248afd84221744348706880f4ba49709
+              created: 1797443997856
+              modified: 1797444017361
+              isPrivate: false
+              description: ""
+              sortKey: -1797443997856
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates?fieldOfStudy=Data Science
+            name: 03 - Filter by Data Science
+            meta:
+              id: req_c6f8d88f41a942c6b6fb3094b10b690b
+              created: 1797444031599
+              modified: 1797444051882
+              isPrivate: false
+              description: ""
+              sortKey: -1797444031599
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates?fieldOfStudy=computer science
+            name: 04 - Case Insensitive Filter
+            meta:
+              id: req_1cabdcffa50c42b68a5e56266a4d01d4
+              created: 1797444068497
+              modified: 1797444086560
+              isPrivate: false
+              description: ""
+              sortKey: -1797444068497
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates?fieldOfStudy=xyzabc
+            name: 05 - Filter by Nonexistent Field
+            meta:
+              id: req_d20ce9d3806b4600b710a52b6d6a1c58
+              created: 1797444096051
+              modified: 1797444105696
+              isPrivate: false
+              description: ""
+              sortKey: -1797444096051
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8081/api/candidates
+            name: 06 - Search Using Param
+            meta:
+              id: req_7555709834eb44238f07d0b1124ae1c3
+              created: 1797444144356
+              modified: 1797444183932
+              isPrivate: false
+              description: ""
+              sortKey: -1797444144356
+            method: GET
+            parameters:
+              - name: fieldOfStudy
+                value: Computer Science
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_cc74e5b85c6f6064cd22b7ec92ffc32b99c608c4
+    created: 1797360614910
+    modified: 1797360614910
+environments:
+  name: Base Environment
+  meta:
+    id: env_cc74e5b85c6f6064cd22b7ec92ffc32b99c608c4
+    created: 1797360614908
+    modified: 1797360614908
+    isPrivate: false

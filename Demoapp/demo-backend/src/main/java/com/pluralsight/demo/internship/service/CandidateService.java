@@ -5,6 +5,7 @@ import com.pluralsight.demo.internship.repository.CandidateRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
+import java.util.Locale;
 import java.util.stream.Collectors;
 
 @Service
@@ -42,10 +43,26 @@ public class CandidateService {
         candidateRepository.deleteById(id);
     }
 
+
+    // New Method added (getCandidatesByFieldOfStudy)
     public List<Candidate> getCandidatesByFieldOfStudy(
             String fieldOfStudy) {
         return  candidateRepository.findAll().stream().filter(
                 c -> c.getFieldOfStudy().equalsIgnoreCase(fieldOfStudy))
                 .collect(Collectors.toList());
+    }
+    // New Method added (searchByName)
+    public List<Candidate> searchByName(String name) {
+        return candidateRepository.findAll().stream().filter(
+                c -> c.getName().toLowerCase().contains(name.toLowerCase()))
+                .collect(Collectors.toList());
+    }
+    // New Method added (searchByEmail)
+    public List<Candidate> searchByEmail(String email) {
+        return candidateRepository.findAll().stream().filter(
+                c -> c.getEmail().toLowerCase().contains(email.toLowerCase()))
+                .collect(Collectors.toList());
+
+
     }
 }
