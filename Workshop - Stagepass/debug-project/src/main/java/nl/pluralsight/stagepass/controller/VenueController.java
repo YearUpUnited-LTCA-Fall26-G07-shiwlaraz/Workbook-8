@@ -2,6 +2,7 @@ package nl.pluralsight.stagepass.controller;
 
 import nl.pluralsight.stagepass.model.Venue;
 import nl.pluralsight.stagepass.service.VenueService;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -32,7 +33,9 @@ public class VenueController {
     @PostMapping
     public ResponseEntity<Venue> createVenue(@RequestBody Venue venue) {
         Venue created = venueService.createVenue(venue);
-        return ResponseEntity.ok(created);
+
+        //Bug: 01 -- Fixed the create response status to HTTP 201 created
+        return ResponseEntity.status(HttpStatus.CREATED).body(created);
     }
 
     @PutMapping("/{id}")
@@ -43,9 +46,10 @@ public class VenueController {
     }
 
     @DeleteMapping("/{id}")
+    // BUG-03: Fixed incorrect DELETE response status to HTTP 204 No Content and HTTP 404 Not Found.
     public ResponseEntity<Void> deleteVenue(@PathVariable Long id) {
         if (venueService.deleteVenue(id)) {
-            return ResponseEntity.ok().build();
+            return ResponseEntity.noContent().build();
         }
         return ResponseEntity.notFound().build();
     }
