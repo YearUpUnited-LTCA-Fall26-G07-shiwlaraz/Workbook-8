@@ -1,0 +1,460 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My API Collection
+meta:
+  id: wrk_1e1ce7967cd8446c80e4cd368b8f1ab3
+  created: 1797732945382
+  modified: 1797732945382
+  description: ""
+collection:
+  - name: Artists
+    meta:
+      id: fld_fc016a0ca48b4702a06b9716500d9a46
+      created: 1797732969577
+      modified: 1797732969577
+      sortKey: -1797732969577
+      description: ""
+    children:
+      - url: http://localhost:8086/api/artists
+        name: 01 - Get All Artists
+        meta:
+          id: req_cb98f063db864f74a3f6fc2327b21397
+          created: 1797733034160
+          modified: 1797734059567
+          isPrivate: false
+          description: ""
+          sortKey: -1797733034160
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "\thttp://localhost:8086/api/artists/1"
+        name: 02 - Get artist by id
+        meta:
+          id: req_b9951eeb6ec241538e7e886729d32391
+          created: 1797734066379
+          modified: 1797734093290
+          isPrivate: false
+          description: ""
+          sortKey: -1797734066379
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/artists
+        name: 03 - Create Artist
+        meta:
+          id: req_07e15b28179443c59bd5642f7c5b8452
+          created: 1797734108487
+          modified: 1797734413687
+          isPrivate: false
+          description: ""
+          sortKey: -1797734108487
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Imagine Dragons",
+              "genre": "Rock",
+              "bio": "American pop rock band."
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/artists/4
+        name: 04 - Update Artist
+        meta:
+          id: req_842467cb453a45c480cbcce51a0c6d55
+          created: 1797734199238
+          modified: 1797734414995
+          isPrivate: false
+          description: ""
+          sortKey: -1797734199238
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "name": "Imagine Dragons",
+                "genre": "Alternative Rock",
+                "bio": "American pop rock band formed in Las Vegas in 2008."
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/artists/4
+        name: 05 - Delete Artist
+        meta:
+          id: req_bb315a30eb87456a937a3800ad867344
+          created: 1797734416178
+          modified: 1797734471478
+          isPrivate: false
+          description: ""
+          sortKey: -1797734416178
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Venues
+    meta:
+      id: fld_d302dba05e2d4348affda6255a73635c
+      created: 1797734547010
+      modified: 1797734634957
+      sortKey: -1797734547010
+      description: ""
+    children:
+      - url: http://localhost:8086/api/venues
+        name: 01 - Get All Venues
+        meta:
+          id: req_27d9c9c137ce4c53a7ef6e87cc1fb4c4
+          created: 1797734638595
+          modified: 1797735253010
+          isPrivate: false
+          description: ""
+          sortKey: -1797734638595
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/venues/1
+        name: 02 - Get Single venue
+        meta:
+          id: req_e08c1a68727e491cbd82bfaf1b19c1b8
+          created: 1797734701796
+          modified: 1797734813059
+          isPrivate: false
+          description: ""
+          sortKey: -1797734701796
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/venues
+        name: "03 - Create venue "
+        meta:
+          id: req_5427cd5782a34c51bd7f6b2d87413bc9
+          created: 1797734786015
+          modified: 1797734984667
+          isPrivate: false
+          description: ""
+          sortKey: -1797734786015
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "name": "Madison Square Garden",
+                "city": "New York",
+                "capacity": 20789
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/venues/4
+        name: "04 - Update venue "
+        meta:
+          id: req_704e03c076e942d0a3518f76764d840a
+          created: 1797734957718
+          modified: 1797735124777
+          isPrivate: false
+          description: ""
+          sortKey: -1797734957718
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "name": "Wells Fargo Center",
+                "city": "Philadelphia",
+                "capacity": 21000
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/venues/4
+        name: 05 - Delete venue
+        meta:
+          id: req_e94594d9b0fe4965bf2b80437e65f070
+          created: 1797735093169
+          modified: 1797735130604
+          isPrivate: false
+          description: ""
+          sortKey: -1797735093169
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Concerts
+    meta:
+      id: fld_cf9bbfccc7b54c798d7cce89527fc5ae
+      created: 1797735223920
+      modified: 1797735223920
+      sortKey: -1797735223920
+      description: ""
+    children:
+      - url: http://localhost:8086/api/concerts
+        name: "01 - Get All concerts "
+        meta:
+          id: req_2a8786a409444ccfb1c70074a96c7026
+          created: 1797735228030
+          modified: 1797736534255
+          isPrivate: false
+          description: ""
+          sortKey: -1797735228030
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/concerts
+        name: "03 - Create concert "
+        meta:
+          id: req_e39b87fff6e1477289bb9cb241a1cc68
+          created: 1797735313935
+          modified: 1797736011239
+          isPrivate: false
+          description: ""
+          sortKey: -1797735313935
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "title": "Dua Lipa Live in Concert",
+                "date": "2027-06-15",
+                "artist": {
+                    "id": 2
+                },
+                "venue": {
+                    "id": 3
+                },
+                "totalSeats": 1500,
+                "availableSeats": 1500,
+                "ticketPrice": 85.00
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/concerts/1
+        name: "02 - Get Single concert "
+        meta:
+          id: req_37b0308e1e65404083c3832921786e3b
+          created: 1797735553153
+          modified: 1797736002415
+          isPrivate: false
+          description: ""
+          sortKey: -1797735553153
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/concerts/7
+        name: "04 - Update concert "
+        meta:
+          id: req_9fb4c641ea4e45f6a643ebeff03e1420
+          created: 1797735966805
+          modified: 1797736244912
+          isPrivate: false
+          description: ""
+          sortKey: -1797735966805
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "title": "Dua Lipa World Tour 2027",
+                "date": "2027-07-20",
+                "artist": {
+                    "id": 2
+                },
+                "venue": {
+                    "id": 3
+                },
+                "totalSeats": 1500,
+                "availableSeats": 1500,
+                "ticketPrice": 95.00
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/concerts/7
+        name: 05 - Delete Concert
+        meta:
+          id: req_e7acde6b4bb745db8f8e9131cfbc7435
+          created: 1797736218847
+          modified: 1797736252973
+          isPrivate: false
+          description: ""
+          sortKey: -1797736218847
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8086/api/concerts/artist/2
+        name: 06 - Get Concerts by artist
+        meta:
+          id: req_6ae805e65fee45d4bf80383b0ff4a7dd
+          created: 1797736474097
+          modified: 1797739408701
+          isPrivate: false
+          description: ""
+          sortKey: -1797736474097
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "http://localhost:8086/api/concerts/upcoming "
+        name: 07 - Get Future Concerts
+        meta:
+          id: req_653458ff026f43cfade3a41e018b7a38
+          created: 1797739396660
+          modified: 1797739465183
+          isPrivate: false
+          description: ""
+          sortKey: -1797739396660
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Booking
+    meta:
+      id: fld_97b3533981e44913b2403dbff075cc2b
+      created: 1797740456205
+      modified: 1797740456205
+      sortKey: -1797740456205
+      description: ""
+    children:
+      - url: "http://localhost:8086/api/concerts/1/summary "
+        name: "01 - Get Booking Summary "
+        meta:
+          id: req_0718b8602e124138810cc6c8e2b9efb3
+          created: 1797740460169
+          modified: 1797740536578
+          isPrivate: false
+          description: ""
+          sortKey: -1797740460169
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_5aef54d3b7663438a14e62841b72ccad3d4ecd42
+    created: 1797732945393
+    modified: 1797732945393
+environments:
+  name: Base Environment
+  meta:
+    id: env_5aef54d3b7663438a14e62841b72ccad3d4ecd42
+    created: 1797732945390
+    modified: 1797732945390
+    isPrivate: false

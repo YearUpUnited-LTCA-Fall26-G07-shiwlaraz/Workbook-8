@@ -49,6 +49,15 @@ public class ConcertService {
         }
         return false;
     }
+    // FEAT-02 - Search Concerts by Artist
+    public List<Concert> getConcertByArtist(Long artistId) {
+        return concertRepository.findByArtistId(artistId);
+    }
+    // FEAT-03 – Upcoming Concerts Filter
+    public List<Concert> getUpcomingConcerts () {
+        return concertRepository.findByDateAfterOrderByDateAsc(LocalDate.now());
+
+    }
 
 
 }

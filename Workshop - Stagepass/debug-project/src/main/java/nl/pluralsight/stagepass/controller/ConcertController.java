@@ -58,4 +58,15 @@ public class ConcertController {
         return ResponseEntity.notFound().build();
     }
 
+    // FEAT-02 - Search Concerts by Artist
+    @GetMapping("/artist/{artistId}")
+    public ResponseEntity<List<Concert>> getConcertsById(@PathVariable Long artistId) {
+        return ResponseEntity.ok(concertService.getConcertByArtist(artistId));
+    }
+    // FEAT-03 – Upcoming Concerts Filter
+    @GetMapping("/upcoming")
+    public ResponseEntity<List<Concert>> getUpcomingConcerts() {
+        return ResponseEntity.ok(concertService.getUpcomingConcerts());
+    }
+
 }
