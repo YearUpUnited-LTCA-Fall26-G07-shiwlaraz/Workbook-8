@@ -493,6 +493,29 @@
             },
             "rebuildPath": true
           }
+        },
+        {
+          "url": "http://localhost:8086/api/concerts/1/summary ",
+          "name": "08 - Get Booking Summary ",
+          "meta": {
+            "id": "req_0718b8602e124138810cc6c8e2b9efb3",
+            "created": 1797740460169,
+            "modified": 1797821065722,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797739396760
+          },
+          "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
         }
       ]
     },
@@ -507,17 +530,119 @@
       },
       "children": [
         {
-          "url": "http://localhost:8086/api/concerts/1/summary ",
-          "name": "01 - Get Booking Summary ",
+          "url": "http://localhost:8086/api/bookings",
+          "name": "01 - Get all booking",
           "meta": {
-            "id": "req_0718b8602e124138810cc6c8e2b9efb3",
-            "created": 1797740460169,
-            "modified": 1797740536578,
+            "id": "req_5f90331589184909b11d1494367c8266",
+            "created": 1797821057661,
+            "modified": 1797821334263,
             "isPrivate": false,
             "description": "",
-            "sortKey": -1797740460169
+            "sortKey": -1797821057661
           },
           "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8086/api/bookings/1",
+          "name": "02 - Get Booking By id",
+          "meta": {
+            "id": "req_3166b773f8c7425b8b814d24457e10b1",
+            "created": 1797821253201,
+            "modified": 1797822425977,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797821253201
+          },
+          "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8086/api/bookings/concert/3",
+          "name": "03 - Bookings for a concert",
+          "meta": {
+            "id": "req_7f94471282ce4f77968c861e89d1bc6a",
+            "created": 1797822001093,
+            "modified": 1797824013349,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797822001093
+          },
+          "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8086/api/bookings",
+          "name": "04 - Create booking ",
+          "meta": {
+            "id": "req_c95e9e3eb9354eba8a4e6a3a9f54b695",
+            "created": 1797823738330,
+            "modified": 1797824030563,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797823738330
+          },
+          "method": "POST",
+          "body": {
+            "mimeType": "application/json",
+            "text": "{\n    \"customerName\": \"Test Customer\",\n    \"customerEmail\": \"test@example.com\",\n    \"concert\": {\n        \"id\": 3\n    },\n    \"numberOfTickets\": 4\n}"
+          },
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8086/api/bookings/5",
+          "name": "05 - Cancel Booking",
+          "meta": {
+            "id": "req_31985f312e6a4c4ab2a7afd9f5b9ccbb",
+            "created": 1797824036826,
+            "modified": 1797824076652,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797824036826
+          },
+          "method": "DELETE",
           "settings": {
             "renderRequestBody": true,
             "encodeUrl": true,

@@ -32,8 +32,10 @@ public class BookingService {
         return bookingRepository.findById(id);
     }
 
+
+    // BUG-05 — Incorrect Booking Filter.
     public List<Booking> getBookingsByConcert(Long concertId) {
-        return bookingRepository.findAll();
+        return bookingRepository.findByConcertId(concertId);
     }
 
     @Transactional
@@ -41,12 +43,23 @@ public class BookingService {
         Concert concert = concertRepository.findById(booking.getConcert().getId())
                 .orElseThrow(() -> new RuntimeException("Concert not found"));
 
+        // FEAT-01 - Overbooking Protection
+        if (booking.getNumberOfTickets() > concert.getAvailableSeats()) {
+            throw new InsufficientSeatsException("Not enough available seats");
+        }
         // Compute total price
-        booking.setTotalPrice(BigDecimal.ZERO);
+        // BUG-04 - Calculate total booking price
+        BigDecimal totalPrice = concert.getTicketPrice().multiply(BigDecimal
+                .valueOf(booking.getNumberOfTickets()));
+        booking.setTotalPrice(totalPrice);
 
         // Set booking date and concert reference
         booking.setBookingDate(LocalDate.now());
         booking.setConcert(concert);
+
+        // BUG-02 - Decrease available seats
+        concert.setAvailableSeats(concert.getAvailableSeats() - booking.getNumberOfTickets());
+        concertRepository.save(concert);
 
         return bookingRepository.save(booking);
     }
